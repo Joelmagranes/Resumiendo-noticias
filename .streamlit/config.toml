@@ -1,0 +1,15 @@
+[theme]
+# Color principal: botones, links activos, elementos destacados
+primaryColor = "#BB86FC"
+ 
+# Fondo general de la página
+backgroundColor = "#121212"
+ 
+# Fondo de elementos secundarios: inputs, sidebar, cajas de selección
+secondaryBackgroundColor = "#1E1E1E"
+ 
+# Color del texto
+textColor = "#EDEDED"
+ 
+# Fuente: "sans serif", "serif", o "monospace"
+font = "sans serif"
